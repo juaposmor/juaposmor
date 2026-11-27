@@ -1,4 +1,4 @@
- <h1 align="center"> ¡Hola! Soy Juan Luis Postigo Moreno 👋 </h1>
+ <h1 align="center"> ¡Hola! Soy Juan Luis Postigo 👋 </h1>
 
 
 <table><tr><td valign="top" width="50%">
