@@ -40,7 +40,3 @@
 </p>
 
 <br/>
-
-<div align="center">
-  <img src="./assets/informatica.gif" width="420" alt="Animación de informática, redes y sistemas"/>
-</div>
