@@ -42,5 +42,5 @@
 <br/>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=0:0f172a,50:1e293b,100:0ea5e9&height=110&section=footer" width="100%" alt="Banner decorativo"/>
+  <img src="./assets/informatica.gif" width="420" alt="Animación de informática, redes y sistemas"/>
 </div>
